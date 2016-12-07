@@ -1,6 +1,7 @@
 This is a [WIP] mod to add Weapons from the Rooster Teeth show RWBY to Terraria.
 Requires TModLoader.
 
+Download: http://s000.tinyupload.com/index.php?file_id=04938119227729422260
 
 Explore Terraria with weapons from team RWBY!
 
